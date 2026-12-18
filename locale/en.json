@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace categories",
+    "description": "Organize sidebar workspaces with collapsible custom categories: create, rename, and delete categories and drag workspaces between them. Categories, workspace order, and collapse state persist. Deleting a category only moves its workspaces to Uncategorized; workspaces and sessions are never deleted."
+  }
+}

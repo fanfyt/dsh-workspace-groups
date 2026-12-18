@@ -1,0 +1,5 @@
+# Bundle patch: one Host row serves the category state over the authenticated
+# connection, while the dsh.client declaration loads ./client.js in the Web UI.
+- insert:
+    - id: workspace-groups
+      name: '@fanfyt/dsh-workspace-groups'

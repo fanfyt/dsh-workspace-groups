@@ -1,0 +1,59 @@
+{
+  "name": "@fanfyt/dsh-workspace-groups",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Collapsible custom categories for DSH sidebar workspaces, with drag-and-drop assignment and Host-persisted state.",
+  "license": "MIT",
+  "author": "fanfyt",
+  "homepage": "https://github.com/fanfyt/dsh-workspace-groups#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fanfyt/dsh-workspace-groups.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fanfyt/dsh-workspace-groups/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "workspace",
+    "categories",
+    "ui"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "groups-core.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
